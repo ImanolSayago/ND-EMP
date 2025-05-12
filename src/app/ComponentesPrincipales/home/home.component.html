@@ -1,0 +1,154 @@
+<app-nav></app-nav>
+
+<header id="header">
+
+    <div class="texto-header">
+        <h1 >Nodo Vidal</h1>
+        <p class="fade-in"class="maquina">{{ textoActual }}</p>
+        <a class="btn" href="#contacto">Contactanos</a>
+    </div>
+
+    <div class="cont-flecha">
+        <a class="flecha" href="#servicios">
+            <img class="img-flecha" src="img/flecha.png" alt="">
+        </a>
+    </div>
+</header>
+
+
+
+
+<main id="servicios">
+
+    <div class="cont-titulo">
+        <h2 class="titulo-servicio">Nuestros servicios</h2>
+    </div>
+
+    <div class="cont-servicios">
+
+        <div class="carta">
+
+            <img class="img-carta" src="img/carta-landing.png" alt="">
+
+            <div class="texto-carta">
+                <h3 class="titulo-carta">Landing page</h3>
+                <p>Aca iria la informacion de manera resumida para mostrar <br>
+                toda la informacion luego en otra pagina</p>
+            </div>
+            
+        </div>
+
+        <div class="carta">
+
+            <img class="img-carta" src="img/sitio.png" alt="">
+
+            <div class="texto-carta">
+                <h3 class="titulo-carta">Sitio web</h3>
+                <p>Aca iria la informacion de manera resumida para mostrar <br>
+                toda la informacion luego en otra pagina</p>
+            </div>
+            
+        </div>
+
+        <div class="carta">
+
+            <img class="img-carta" src="img/mercado-carta.png" alt="">
+
+            <div class="texto-carta">
+                <h3 class="titulo-carta">E-Commerce</h3>
+                <p>Aca iria la informacion de manera resumida para mostrar <br>
+                toda la informacion luego en otra pagina</p>
+            </div>
+            
+        </div>
+
+         <div class="carta">
+
+            <img class="img-carta" src="img/inst-carta.png" alt="">
+
+            <div class="texto-carta">
+                <h3 class="titulo-carta">Institucional</h3>
+                <p>Aca iria la informacion de manera resumida para mostrar <br>
+                toda la informacion luego en otra pagina</p>
+            </div>
+            
+        </div>
+
+    </div>
+
+    <a class="btn-servicios" href="">Ver mas informacion</a>
+</main>
+
+<section id="nosotros">
+
+    <div class="cont-titulo">
+        <h2>Sobre nosotros</h2>
+    </div>
+
+
+    <div class="cont-nosotros">
+
+        <div class="cont-img-nosotros">
+            <img src="img/b (1).png" alt="">
+        </div>
+
+        <div class="cont-texto-nosotros">
+            <p>Somos Nodo Vidal creada el 11/05/2025, destacando creatividad, compromiso y soluciones pensadas a medida. <br>
+                Nacimos con una idea clara: brindar a emprendedores, profesionales y pequeñas empresas la posibilidad de tener 
+                presencia digital con herramientas modernas, accesibles y adaptadas a sus necesidades reales.</p>
+        </div>
+
+    </div>
+            
+        
+
+    <div class="cont-elegirnos">
+            <div class="subtitulo-cont">
+                <h3 class="subtitulo">¿Por que elegirnos?</h3>
+             </div>
+
+             <div class="info-elegirnos">
+                <p>En Nodo Vidal transformamos ideas en experiencias digitales. Nos especializamos en desarrollar sitios web a medida que no solo se ven bien, sino que funcionan. <br> Combinamos diseño moderno, código limpio y enfoque estratégico para crear soluciones pensadas específicamente para tu negocio.
+
+                    Creemos en la comunicación cercana, la entrega responsable y en brindar un producto que realmente te ayude a crecer. <br> No usamos plantillas genéricas: cada proyecto es único y personalizado desde cero. Elegirnos es apostar por un equipo joven, apasionado y comprometido con la excelencia.
+                </p>
+             </div>
+    </div>
+
+</section>
+<section id="contacto" >
+  <section class="cont-formulario">
+    <form [formGroup]="formulario" (ngSubmit)="onSubmit()" class="animar-form">
+      <h2 class="titulo-contacto">Formulario de contacto</h2>
+
+      <div class="cont-campos">
+        <div class="campo">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" formControlName="nombre" placeholder="Tu nombre" />
+        </div>
+
+        <div class="campo">
+          <label for="numero">Número telefónico</label>
+          <input type="text" id="numero" formControlName="numero" placeholder="Ej: +54 9 11 1234 5678" />
+        </div>
+
+        <div class="campo">
+          <label for="motivo">Motivo de contacto</label>
+          <input type="text" id="motivo" formControlName="motivo" placeholder="Consulta / Cotización / Otro" />
+        </div>
+
+        <div class="campo">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" formControlName="mensaje" placeholder="Escribinos tu consulta..." rows="4"></textarea>
+        </div>
+      </div>
+
+      <div class="boton">
+        <button type="submit" class="btnform">Enviar formulario</button>
+      </div>
+    </form>
+  </section>
+</section>
+
+
+<app-footer></app-footer>

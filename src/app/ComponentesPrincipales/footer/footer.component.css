@@ -1,0 +1,83 @@
+/* Estilos generales para el footer */
+.footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 40px 20px;
+  background-color: #0D0D0D;
+  color: white;
+  flex-wrap: wrap; /* Para que se acomode mejor en móviles */
+}
+
+.cont-img img {
+  width: 300px; /* Ajusta el tamaño según lo que necesites */
+  height: auto;
+  transition: transform 0.5s ease;
+}
+
+.cont-img img:hover{
+    transform: scale(1.25);
+}
+
+footer h4 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #5F32FF;
+  padding-bottom: 5px;
+}
+
+footer ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+footer ul li {
+  margin: 10px 0;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #5F32FF;
+}
+
+
+
+/* Flex para la distribución en el footer */
+.footer .cont-img,
+.footer .enlaces,
+.footer .redes {
+  display: flex;
+  flex-direction: column;
+ 
+}
+
+.footer .enlaces,
+.footer .redes {
+  align-items: flex-start;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer .cont-img img {
+    margin-bottom: 20px;
+  }
+
+  .footer .enlaces, .footer .redes {
+    margin-top: 20px;
+  }
+
+
+}
+
+
