@@ -5,7 +5,7 @@
     flex-direction: column;
     align-items: center;
     margin: auto auto;
-     min-height: 100vh;
+     min-height: 80vh;
 }
 
 #header .texto-header{
@@ -56,23 +56,34 @@
    transform: translateY(-3px);
     box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
 }
-#header .cont-flecha {
+ .cont-flecha {
   transition: transform 0.5s ease;
+  text-align: center;
 }
 
-#header .cont-flecha:hover {
+ .cont-flecha:hover {
   transform: translateY(10px);
 }
 
 
 @media(max-width:768px)
 {
+  #header .texto-header{
+    width: 100%;
+  }
     #header .texto-header h1{
-        font-size: 5rem;
+        font-size: 4rem;
+        text-align: center;
+          word-break: keep-all;
+  white-space: nowrap;
+    }
+    #header .texto-header h1:hover{
+      transform: scale(1,2);
     }
 
     #header .texto-header p{
-    font-size:1.4rem;
+    font-size:1rem;
+    
         }
     
     .btn{
@@ -88,13 +99,10 @@
     }
 }
 
-
-/*Estilos de los servicios*/
-
 #servicios{
     display: flex;
     flex-direction: column;
-    background-color: #5F32FF;
+     background: linear-gradient(to bottom, #0D0D0D, #5F32FF, #0D0D0D);
     align-items: center;
     justify-content: space-around;
     height: 100vh;
@@ -128,7 +136,7 @@
     border-radius: 10px;
     width: 100%;
     max-width: 390px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* Para un efecto de profundidad */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
     transition: transform 0.3s ease;
 }
 
@@ -193,10 +201,25 @@
     box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
 }
 
+.btn-carta{
+  color: #000000;
+  padding: 10px;
+  border: 1px solid black;
+  margin-top: 15px;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: transform 0.5s ease;
+  cursor: pointer;
+}
+
+.btn-carta:hover{
+  transform: scale(1.2);
+}
+
 @media (max-width: 768px) {
   #servicios {
     padding: 20px;
-    height: auto; /* Para que se adapte al contenido */
+    height: auto;
   }
 
   .cont-titulo .titulo-servicio {
@@ -205,7 +228,7 @@
   }
 
   .cont-servicios {
-    flex-direction: column; /* Las cartas se apilan */
+    flex-direction: column;
     align-items: center;
     gap: 20px;
   }
@@ -239,13 +262,11 @@
   }
 }
 
-
-/* Estilos section nosotros*/
-
 #nosotros{
-    height: 120vh;
+    height: auto;
     display: flex;
     flex-direction: column;
+    background: linear-gradient(to bottom, #0b0a0f, #0D0D0D, #5F32FF);
 }
 
 #nosotros .cont-titulo{
@@ -258,7 +279,7 @@
     color: #ffffff;
     transition: 0.6s color ease;
     margin-top: 20px;
-    border-bottom: 1px solid rgb(65, 64, 64)¿;
+   
 }
 
 #nosotros .cont-titulo h2:hover {
@@ -269,17 +290,20 @@
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: space-around;
+    justify-content: space-evenly;
     padding: 20px;
-    border-bottom: 1px solid rgb(73, 73, 73);
     margin-bottom: 20px;
 }
 
 #nosotros .cont-nosotros .cont-texto-nosotros{
     margin-left: 20px;
+    width: 500px;
+    height: auto;
+      
 }
 #nosotros .cont-nosotros .cont-texto-nosotros p{
     font-size: 1.5rem;
+    line-height: 1.7;
 }
 
 #nosotros .cont-elegirnos{
@@ -287,6 +311,7 @@
     flex-direction: column;
     align-items: center;
 }
+
 
 #nosotros .cont-elegirnos .subtitulo-cont .subtitulo{
     font-size: 3rem;
@@ -301,8 +326,8 @@
 
 
 #nosotros .cont-elegirnos .info-elegirnos {
-    width: 90%;
-   
+    width: 80%;
+   margin-bottom: 130px;
 }
 #nosotros .cont-elegirnos .info-elegirnos p{
     font-size: 1.5rem;
@@ -312,35 +337,43 @@
 
 @media(max-width:768px)
 {
-    #nosotros{
-        margin-bottom: 900px;
-    }
+    
     #nosotros .cont-titulo h2{
-        font-size:3.5rem;
+        font-size:2.5rem;
     }
 
     #nosotros .cont-nosotros{
         flex-direction: column-reverse;
+       
     }
+    #nosotros .cont-nosotros .cont-texto-nosotros {
+    width: 100%;
+    padding: 0 20px;
+}
 
     #nosotros .cont-nosotros .cont-texto-nosotros p{
-        font-size: 1.3rem;
-        text-align: center;
+        font-size: 1.3rem;      
     }
 
-     #nosotros .cont-nosotros .cont-img-nosotros img{
-        height: 250px;
-     }
+    #nosotros .cont-nosotros .cont-img-nosotros img {
+    height: 250px;
+    max-width: 100%;
+    object-fit: contain;
+}
 
      #nosotros .cont-elegirnos .subtitulo-cont .subtitulo{
-        font-size: 3.5rem;
+        font-size: 2.5rem;
      }
-
+ #nosotros .cont-elegirnos .info-elegirnos{
+  margin-bottom: -20px;
+ }
      #nosotros .cont-elegirnos .info-elegirnos p{
         font-size: 1.3rem;
-        text-align: center;
+       
         margin-bottom: 140px;
      }
+
+ 
 
 }
 
@@ -348,7 +381,7 @@
 /*Estilos section formulario*/
 
 #contacto {
-  background-color: #5F32FF;
+ background: linear-gradient(to bottom, #5F32FF, #0D0D0D);
   padding: 80px 20px;
   display: flex;
   justify-content: center;
@@ -369,11 +402,12 @@
   color: #5F32FF;
   font-size: 3rem;
   margin-bottom: 30px;
-  transition: transform 0.5s ease;
+  transition: color 0.3s ease;
 }
 
-.titulo-contacto:hover{
-  transform: scale(1.2);
+.titulo-contacto:hover {
+  color: white;
+  -webkit-text-stroke: 1px #5F32FF;
 }
 
 .cont-campos {
@@ -417,15 +451,16 @@
   color: white;
   border: none;
   padding: 12px 25px;
-  border-radius: 8px;
+  border-radius: 4px;
   font-size: 1.3rem;
   cursor: pointer;
   transition: all 0.5s ease;
 }
 
 .btnform:hover {
-  background-color: #4321b8;
-  transform: scale(1.2);
+  background-color: #ffffff;
+  color: #5F32FF;
+  box-shadow: 0 0 0 1px #5F32FF;
 }
 
 @media (max-width: 768px) {
@@ -454,6 +489,10 @@
     font-size: 1.2rem;
     padding: 10px;
   }
+
+  .btnform:hover{
+    transform: scale(1.1);
+  }
 }
 
 .seccion-animada {
@@ -470,10 +509,13 @@
 
 .maquina {
   font-size: 1.5rem;
-  white-space: nowrap;
+  white-space: normal; /* Cambiá esto */
+  word-wrap: break-word; /* Para que corte bien */
   overflow: hidden;
   border-right: 2px solid #5F32FF;
   animation: blink 0.7s steps(1) infinite;
+  max-width: 90vw;
+  text-align: center;
 }
 
 @keyframes blink {

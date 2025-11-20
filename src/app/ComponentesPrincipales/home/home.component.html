@@ -3,7 +3,7 @@
 <header id="header">
 
     <div class="texto-header">
-        <h1 >Nodo Vidal</h1>
+        <h1 >Coast Dev</h1>
         <p class="fade-in"class="maquina">{{ textoActual }}</p>
         <a class="btn" href="#contacto">Contactanos</a>
     </div>
@@ -34,6 +34,7 @@
                 <h3 class="titulo-carta">Landing page</h3>
                 <p>Aca iria la informacion de manera resumida para mostrar <br>
                 toda la informacion luego en otra pagina</p>
+                <a class="btn-carta" (click)="irLanding()">+Informacion</a>
             </div>
             
         </div>
@@ -46,6 +47,7 @@
                 <h3 class="titulo-carta">Sitio web</h3>
                 <p>Aca iria la informacion de manera resumida para mostrar <br>
                 toda la informacion luego en otra pagina</p>
+                <a class="btn-carta" (click)="irSitio()">+Informacion</a>
             </div>
             
         </div>
@@ -58,6 +60,7 @@
                 <h3 class="titulo-carta">E-Commerce</h3>
                 <p>Aca iria la informacion de manera resumida para mostrar <br>
                 toda la informacion luego en otra pagina</p>
+                <a class="btn-carta" (click)="irEcommerce()">+Informacion</a>
             </div>
             
         </div>
@@ -70,13 +73,18 @@
                 <h3 class="titulo-carta">Institucional</h3>
                 <p>Aca iria la informacion de manera resumida para mostrar <br>
                 toda la informacion luego en otra pagina</p>
+                <a class="btn-carta" (click)="irLanding()">+Informacion</a>
             </div>
             
         </div>
 
     </div>
 
-    <a class="btn-servicios" href="">Ver mas informacion</a>
+   <div class="cont-flecha">
+        <a class="flecha" href="#nosotros">
+            <img class="img-flecha" src="img/flecha.png" alt="">
+        </a>
+    </div>
 </main>
 
 <section id="nosotros">
@@ -108,14 +116,19 @@
              </div>
 
              <div class="info-elegirnos">
-                <p>En Nodo Vidal transformamos ideas en experiencias digitales. Nos especializamos en desarrollar sitios web a medida que no solo se ven bien, sino que funcionan. <br> Combinamos diseño moderno, código limpio y enfoque estratégico para crear soluciones pensadas específicamente para tu negocio.
-
-                    Creemos en la comunicación cercana, la entrega responsable y en brindar un producto que realmente te ayude a crecer. <br> No usamos plantillas genéricas: cada proyecto es único y personalizado desde cero. Elegirnos es apostar por un equipo joven, apasionado y comprometido con la excelencia.
-                </p>
+                <p>Creemos que un sitio web debe ser más que una simple tarjeta de presentación en línea. Nuestros diseños son interactivos y personalizados, adaptados a las necesidades únicas de cada cliente. Buscamos capturar la esencia de tu marca y transmitirla de manera efectiva a través de una experiencia visual y funcional que cautive a tus usuarios.</p>
              </div>
     </div>
 
+ <div class="cont-flecha">
+        <a class="flecha" href="#contacto">
+            <img class="img-flecha" src="img/flecha.png" alt="">
+        </a>
+        
+    </div>
 </section>
+
+
 <section id="contacto" >
   <section class="cont-formulario">
     <form [formGroup]="formulario" (ngSubmit)="onSubmit()" class="animar-form">
@@ -147,6 +160,7 @@
         <button type="submit" class="btnform">Enviar formulario</button>
       </div>
     </form>
+    
   </section>
 </section>
 
