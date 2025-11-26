@@ -4,15 +4,14 @@ import { Mail } from '../Interfaces/Mail';
 import { Observable } from 'rxjs';
 
 @Injectable({
-  providedIn: 'root'
+  providedIn: 'root',
 })
 export class MailService {
-
- api = "http://localhost:8080/api/mail";
+  api = 'http://localhost:8080/api/mail';
   http = inject(HttpClient);
 
   enviarGmail(mail: Mail): Observable<boolean> {
-  const url = `${this.api}/enviar`;
-  return this.http.post<boolean>(url, mail);
-}
+    const url = `${this.api}/enviar`;
+    return this.http.post<boolean>(url, mail);
+  }
 }

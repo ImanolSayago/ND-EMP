@@ -8,9 +8,8 @@ describe('InstitucionalInfoComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [InstitucionalInfoComponent]
-    })
-    .compileComponents();
+      imports: [InstitucionalInfoComponent],
+    }).compileComponents();
 
     fixture = TestBed.createComponent(InstitucionalInfoComponent);
     component = fixture.componentInstance;

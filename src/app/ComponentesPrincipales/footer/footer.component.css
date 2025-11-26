@@ -4,7 +4,7 @@
   justify-content: space-around;
   align-items: center;
   padding: 40px 20px;
-  background-color: #0D0D0D;
+  background-color: #0d0d0d;
   color: white;
   flex-wrap: wrap; /* Para que se acomode mejor en móviles */
 }
@@ -15,14 +15,14 @@
   transition: transform 0.5s ease;
 }
 
-.cont-img img:hover{
-    transform: scale(1.25);
+.cont-img img:hover {
+  transform: scale(1.25);
 }
 
 footer h4 {
   font-size: 1.5rem;
   margin-bottom: 10px;
-  border-bottom: 2px solid #5F32FF;
+  border-bottom: 2px solid #5f32ff;
   padding-bottom: 5px;
 }
 
@@ -43,10 +43,8 @@ footer a {
 }
 
 footer a:hover {
-  color: #5F32FF;
+  color: #5f32ff;
 }
-
-
 
 /* Flex para la distribución en el footer */
 .footer .cont-img,
@@ -54,7 +52,6 @@ footer a:hover {
 .footer .redes {
   display: flex;
   flex-direction: column;
-
 }
 
 .footer .enlaces,
@@ -75,13 +72,7 @@ footer a:hover {
     margin-bottom: 20px;
   }
 
-  .enlaces{
+  .enlaces {
     margin-bottom: 15px;
   }
-
- 
-
-
 }
-
-

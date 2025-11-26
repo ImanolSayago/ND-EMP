@@ -1,135 +1,131 @@
 <app-nav></app-nav>
 
 <header id="header">
+  <div class="texto-header">
+    <h1>Coast Dev</h1>
+    <p class="fade-in" class="maquina">{{ textoActual }}</p>
+    <a class="btn" href="#contacto">Contactanos</a>
+  </div>
 
-    <div class="texto-header">
-        <h1 >Coast Dev</h1>
-        <p class="fade-in"class="maquina">{{ textoActual }}</p>
-        <a class="btn" href="#contacto">Contactanos</a>
-    </div>
-
-    <div class="cont-flecha">
-        <a class="flecha" href="#servicios">
-            <img class="img-flecha" src="img/flecha.png" alt="">
-        </a>
-    </div>
+  <div class="cont-flecha">
+    <a class="flecha" href="#servicios">
+      <img class="img-flecha" src="img/flecha.png" alt="" />
+    </a>
+  </div>
 </header>
 
-
-
-
 <main id="servicios">
+  <div class="cont-titulo">
+    <h2 class="titulo-servicio">Nuestros servicios</h2>
+  </div>
 
-    <div class="cont-titulo">
-        <h2 class="titulo-servicio">Nuestros servicios</h2>
+  <div class="cont-servicios">
+    <div class="carta">
+      <img class="img-carta" src="img/carta-landing.png" alt="" />
+
+      <div class="texto-carta">
+        <h3 class="titulo-carta">Landing page</h3>
+        <p>
+          Aca iria la informacion de manera resumida para mostrar <br />
+          toda la informacion luego en otra pagina
+        </p>
+        <a class="btn-carta" (click)="irLanding()">+Informacion</a>
+      </div>
     </div>
 
-    <div class="cont-servicios">
+    <div class="carta">
+      <img class="img-carta" src="img/sitio.png" alt="" />
 
-        <div class="carta">
-
-            <img class="img-carta" src="img/carta-landing.png" alt="">
-
-            <div class="texto-carta">
-                <h3 class="titulo-carta">Landing page</h3>
-                <p>Aca iria la informacion de manera resumida para mostrar <br>
-                toda la informacion luego en otra pagina</p>
-                <a class="btn-carta" (click)="irLanding()">+Informacion</a>
-            </div>
-            
-        </div>
-
-        <div class="carta">
-
-            <img class="img-carta" src="img/sitio.png" alt="">
-
-            <div class="texto-carta">
-                <h3 class="titulo-carta">Sitio web</h3>
-                <p>Aca iria la informacion de manera resumida para mostrar <br>
-                toda la informacion luego en otra pagina</p>
-                <a class="btn-carta" (click)="irSitio()">+Informacion</a>
-            </div>
-            
-        </div>
-
-        <div class="carta">
-
-            <img class="img-carta" src="img/mercado-carta.png" alt="">
-
-            <div class="texto-carta">
-                <h3 class="titulo-carta">E-Commerce</h3>
-                <p>Aca iria la informacion de manera resumida para mostrar <br>
-                toda la informacion luego en otra pagina</p>
-                <a class="btn-carta" (click)="irEcommerce()">+Informacion</a>
-            </div>
-            
-        </div>
-
-         <div class="carta">
-
-            <img class="img-carta" src="img/inst-carta.png" alt="">
-
-            <div class="texto-carta">
-                <h3 class="titulo-carta">Institucional</h3>
-                <p>Aca iria la informacion de manera resumida para mostrar <br>
-                toda la informacion luego en otra pagina</p>
-                <a class="btn-carta" (click)="irLanding()">+Informacion</a>
-            </div>
-            
-        </div>
-
+      <div class="texto-carta">
+        <h3 class="titulo-carta">Sitio web</h3>
+        <p>
+          Aca iria la informacion de manera resumida para mostrar <br />
+          toda la informacion luego en otra pagina
+        </p>
+        <a class="btn-carta" (click)="irSitio()">+Informacion</a>
+      </div>
     </div>
 
-   <div class="cont-flecha">
-        <a class="flecha" href="#nosotros">
-            <img class="img-flecha" src="img/flecha.png" alt="">
-        </a>
+    <div class="carta">
+      <img class="img-carta" src="img/mercado-carta.png" alt="" />
+
+      <div class="texto-carta">
+        <h3 class="titulo-carta">E-Commerce</h3>
+        <p>
+          Aca iria la informacion de manera resumida para mostrar <br />
+          toda la informacion luego en otra pagina
+        </p>
+        <a class="btn-carta" (click)="irEcommerce()">+Informacion</a>
+      </div>
     </div>
+
+    <div class="carta">
+      <img class="img-carta" src="img/inst-carta.png" alt="" />
+
+      <div class="texto-carta">
+        <h3 class="titulo-carta">Institucional</h3>
+        <p>
+          Aca iria la informacion de manera resumida para mostrar <br />
+          toda la informacion luego en otra pagina
+        </p>
+        <a class="btn-carta" (click)="irLanding()">+Informacion</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="cont-flecha">
+    <a class="flecha" href="#nosotros">
+      <img class="img-flecha" src="img/flecha.png" alt="" />
+    </a>
+  </div>
 </main>
 
 <section id="nosotros">
+  <div class="cont-titulo">
+    <h2>Sobre nosotros</h2>
+  </div>
 
-    <div class="cont-titulo">
-        <h2>Sobre nosotros</h2>
+  <div class="cont-nosotros">
+    <div class="cont-img-nosotros">
+      <img src="img/b (1).png" alt="" />
     </div>
 
-
-    <div class="cont-nosotros">
-
-        <div class="cont-img-nosotros">
-            <img src="img/b (1).png" alt="">
-        </div>
-
-        <div class="cont-texto-nosotros">
-            <p>Somos Nodo Vidal creada el 11/05/2025, destacando creatividad, compromiso y soluciones pensadas a medida. <br>
-                Nacimos con una idea clara: brindar a emprendedores, profesionales y pequeñas empresas la posibilidad de tener 
-                presencia digital con herramientas modernas, accesibles y adaptadas a sus necesidades reales.</p>
-        </div>
-
+    <div class="cont-texto-nosotros">
+      <p>
+        Somos Nodo Vidal creada el 11/05/2025, destacando creatividad,
+        compromiso y soluciones pensadas a medida. <br />
+        Nacimos con una idea clara: brindar a emprendedores, profesionales y
+        pequeñas empresas la posibilidad de tener presencia digital con
+        herramientas modernas, accesibles y adaptadas a sus necesidades reales.
+      </p>
     </div>
-            
-        
+  </div>
 
-    <div class="cont-elegirnos">
-            <div class="subtitulo-cont">
-                <h3 class="subtitulo">¿Por que elegirnos?</h3>
-             </div>
-
-             <div class="info-elegirnos">
-                <p>Creemos que un sitio web debe ser más que una simple tarjeta de presentación en línea. Nuestros diseños son interactivos y personalizados, adaptados a las necesidades únicas de cada cliente. Buscamos capturar la esencia de tu marca y transmitirla de manera efectiva a través de una experiencia visual y funcional que cautive a tus usuarios.</p>
-             </div>
+  <div class="cont-elegirnos">
+    <div class="subtitulo-cont">
+      <h3 class="subtitulo">¿Por que elegirnos?</h3>
     </div>
 
- <div class="cont-flecha">
-        <a class="flecha" href="#contacto">
-            <img class="img-flecha" src="img/flecha.png" alt="">
-        </a>
-        
+    <div class="info-elegirnos">
+      <p>
+        Creemos que un sitio web debe ser más que una simple tarjeta de
+        presentación en línea. Nuestros diseños son interactivos y
+        personalizados, adaptados a las necesidades únicas de cada cliente.
+        Buscamos capturar la esencia de tu marca y transmitirla de manera
+        efectiva a través de una experiencia visual y funcional que cautive a
+        tus usuarios.
+      </p>
     </div>
+  </div>
+
+  <div class="cont-flecha">
+    <a class="flecha" href="#contacto">
+      <img class="img-flecha" src="img/flecha.png" alt="" />
+    </a>
+  </div>
 </section>
 
-
-<section id="contacto" >
+<section id="contacto">
   <section class="cont-formulario">
     <form [formGroup]="formulario" (ngSubmit)="onSubmit()" class="animar-form">
       <h2 class="titulo-contacto">Formulario de contacto</h2>
@@ -137,22 +133,42 @@
       <div class="cont-campos">
         <div class="campo">
           <label for="nombre">Nombre</label>
-          <input type="text" id="nombre" formControlName="nombre" placeholder="Tu nombre" />
+          <input
+            type="text"
+            id="nombre"
+            formControlName="nombre"
+            placeholder="Tu nombre"
+          />
         </div>
 
         <div class="campo">
           <label for="numero">Número telefónico</label>
-          <input type="text" id="numero" formControlName="numero" placeholder="Ej: +54 9 11 1234 5678" />
+          <input
+            type="text"
+            id="numero"
+            formControlName="numero"
+            placeholder="Ej: +54 9 11 1234 5678"
+          />
         </div>
 
         <div class="campo">
           <label for="motivo">Motivo de contacto</label>
-          <input type="text" id="motivo" formControlName="motivo" placeholder="Consulta / Cotización / Otro" />
+          <input
+            type="text"
+            id="motivo"
+            formControlName="motivo"
+            placeholder="Consulta / Cotización / Otro"
+          />
         </div>
 
         <div class="campo">
           <label for="mensaje">Mensaje</label>
-          <textarea id="mensaje" formControlName="mensaje" placeholder="Escribinos tu consulta..." rows="4"></textarea>
+          <textarea
+            id="mensaje"
+            formControlName="mensaje"
+            placeholder="Escribinos tu consulta..."
+            rows="4"
+          ></textarea>
         </div>
       </div>
 
@@ -160,9 +176,7 @@
         <button type="submit" class="btnform">Enviar formulario</button>
       </div>
     </form>
-    
   </section>
 </section>
-
 
 <app-footer></app-footer>

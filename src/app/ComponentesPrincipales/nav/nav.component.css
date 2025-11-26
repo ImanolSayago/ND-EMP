@@ -1,5 +1,5 @@
-a{
-    cursor: pointer;
+a {
+  cursor: pointer;
 }
 
 .nav {
@@ -7,7 +7,7 @@ a{
   justify-content: space-around;
   align-items: center;
   padding: 1rem;
-  background-color: #0D0D0D;
+  background-color: #0d0d0d;
 }
 
 .logo {
@@ -32,8 +32,7 @@ a{
 }
 
 .nav-links a:hover {
-  color: #5F32FF;
-
+  color: #5f32ff;
 }
 .menu-btn {
   display: none;
@@ -44,8 +43,8 @@ a{
   cursor: pointer;
 }
 
-.img-nav{
-    width: 120px;
+.img-nav {
+  width: 120px;
 }
 
 .menu-btn {
@@ -58,7 +57,6 @@ a{
 }
 
 @media (max-width: 768px) {
-
   .nav {
     flex-direction: row;
     align-items: center;
@@ -67,7 +65,7 @@ a{
 
   .menu-btn {
     display: block;
-    
+
     margin-bottom: 0.5rem;
   }
 

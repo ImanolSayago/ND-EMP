@@ -7,18 +7,14 @@ import { Router } from '@angular/router';
   selector: 'app-nav',
   imports: [CommonModule],
   templateUrl: './nav.component.html',
-  styleUrl: './nav.component.css'
+  styleUrl: './nav.component.css',
 })
 export class NavComponent {
- rutas = inject(Router);
- 
+  rutas = inject(Router);
+
   isMenuOpen = false;
- 
 
   toggleMenu() {
     this.isMenuOpen = !this.isMenuOpen;
   }
-
-
-  
 }
